@@ -1,0 +1,6 @@
+Pertimbangan,Hasil
+Performa,Silhouette CV 0.1789 (SD 0.0070); eta2 CV 0.4940; Davies-Bouldin CV 2.009
+Stabilitas,ARI antar-refit 0.966; porsi cluster terkecil 38.6%
+Kompleksitas,42 parameter model (K-Means)
+Efisiensi,waktu fit rata-rata 0.04 dtk per fold; waktu tuning 326 dtk
+Kesesuaian dengan tujuan,2 cluster pada fitur hasil seleksi fold; eta2 0.494 menunjukkan seberapa jauh cluster membedakan tingkat kepadatan

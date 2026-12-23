@@ -1,0 +1,101 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cpu_count": 2,
+  "ram_gb": 13.6,
+  "paket": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.0",
+    "seaborn": "0.13.2",
+    "optuna": "5.1.0",
+    "joblib": "1.6.0"
+  },
+  "seed": 42,
+  "cutoff": "2023-07-01",
+  "data": {
+    "berkas": "MTD_complete_data.csv",
+    "ukuran_mb": 829.3,
+    "md5": "773251d3fdef44b22dc7a9648359b79a",
+    "baris": 3699308,
+    "sensor": 300,
+    "rentang": [
+      "2022-06-01 00:00:00",
+      "2023-10-31 23:00:00"
+    ]
+  },
+  "sampel": {
+    "latih": 100000,
+    "uji": 100000
+  },
+  "validasi_m6": {
+    "fold": 3,
+    "blok": [
+      [
+        "2022-06-01",
+        "2022-09-30"
+      ],
+      [
+        "2022-10-01",
+        "2022-12-31"
+      ],
+      [
+        "2023-01-01",
+        "2023-03-31"
+      ],
+      [
+        "2023-04-01",
+        "2023-06-30"
+      ]
+    ],
+    "n_latih_fold": 30000,
+    "n_validasi_fold": 20000
+  },
+  "model_final": {
+    "nama": "K-Means",
+    "parameter_tuning": {
+      "n_clusters": 2,
+      "init": "k-means++",
+      "n_init": 1,
+      "tol": 0.01
+    },
+    "parameter_sampel_penuh": {
+      "n_clusters": 2,
+      "init": "k-means++",
+      "n_init": 1,
+      "tol": 0.01
+    },
+    "jumlah_fitur_terpilih": 20,
+    "fitur": [
+      "num__log_intensity",
+      "num__intensity_per_lane",
+      "num__rel_intensity",
+      "num__hour_sin",
+      "num__hour_cos",
+      "num__lanes",
+      "num__maxspeed",
+      "num__length",
+      "num__delta_lag",
+      "num__nbr_mean",
+      "num__nbr_gap",
+      "num__dow_sin",
+      "num__dow_cos",
+      "bin__is_non_working",
+      "bin__oneway_flag",
+      "cat__highway_group_motorway_trunk",
+      "cat__highway_group_primary",
+      "cat__highway_group_residential",
+      "cat__highway_group_secondary",
+      "cat__highway_group_tertiary"
+    ]
+  },
+  "pemeriksaan_reproduksi": {
+    "ARI_run_ulang": 1.0,
+    "label_identik_run_ulang": true,
+    "label_identik_setelah_load": true,
+    "sama_dengan_sel_6.11": true,
+    "hash_label_uji": "4bdf4f50837d8d2eb1d5edcedb94ad29"
+  }
+}

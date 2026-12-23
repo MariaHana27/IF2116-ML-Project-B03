@@ -1,0 +1,52 @@
+{
+  "project_id": "B03",
+  "model_final": "K-Means",
+  "pipeline": [
+    "RelFeatures",
+    "ColumnTransformer (imputer, StandardScaler, one-hot)",
+    "ColSel (20 dari 22 kolom)",
+    "KMeans"
+  ],
+  "hyperparameter": {
+    "n_clusters": 2,
+    "init": "k-means++",
+    "n_init": 1,
+    "tol": 0.01
+  },
+  "seed": 42,
+  "cutoff_temporal": "2023-07-01",
+  "sampel": {
+    "latih": 100000,
+    "uji": 100000
+  },
+  "kolom_terpilih_indeks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "file_model": "models/final_model/final_model.joblib",
+  "catatan": "Kelas RelFeatures dan ColSel berada pada src/feature_engineering.py. Muat dengan joblib setelah menambahkan root repository ke sys.path.",
+  "hasil_data_uji": {
+    "silhouette": 0.1933,
+    "davies_bouldin": 1.844,
+    "calinski_harabasz": 24208,
+    "eta2": 0.4802
+  }
+}

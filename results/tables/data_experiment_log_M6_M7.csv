@@ -1,0 +1,11 @@
+eksperimen,algoritma,parameter,seed,silhouette,davies_bouldin,calinski_harabasz,catatan
+M6 perbandingan CV,"K-Means (default, K=3)","{'n_clusters': 3, 'init': 'k-means++', 'n_init': 10, 'tol': 0.0001}",42,0.1032,2.5608,2887.3924,CV rata-rata 3 fold; ARI stabilitas 0.964
+M6 perbandingan CV,K-Means (tuned),"{'n_clusters': 2, 'init': 'k-means++', 'n_init': 1, 'tol': 0.01}",42,0.1789,2.0088,4158.0986,CV rata-rata 3 fold; ARI stabilitas 0.966
+M6 perbandingan CV,BIRCH (tuned),"{'threshold': 1.7037536116525662, 'branching_factor': 100, 'n_clusters': 3}",42,0.1317,2.1725,2230.383,CV rata-rata 3 fold; ARI stabilitas 0.170
+M6 perbandingan CV,GMM (tuned),"{'n_components': 2, 'covariance_type': 'full', 'reg_covar': 0.08781643618768444, 'n_init': 3, 'init_params': 'kmeans'}",42,0.1912,2.5537,2001.4164,CV rata-rata 3 fold; ARI stabilitas 0.962
+M6 konfirmasi uji,B3 aturan jam sepi x motorway/trunk,,42,0.146,2.1137,8615.6341,ruang acuan UTS; baseline UTS
+M6 konfirmasi uji,"K-Means UTS (Set A, K=3)",,42,0.2055,1.6502,19741.2683,ruang acuan UTS; baseline UTS
+M6 konfirmasi uji,"K-Means default (fitur terseleksi, K=3)",,42,0.1284,2.335,17122.3792,"ruang acuan UTS; {'n_clusters': 3, 'init': 'k-means++', 'n_init': 10, 'tol': 0.0001}"
+M6 konfirmasi uji,K-Means tuned,,42,0.1933,1.8436,24208.4813,"ruang acuan UTS; {'n_clusters': 2, 'init': 'k-means++', 'n_init': 1, 'tol': 0.01}"
+M6 konfirmasi uji,BIRCH tuned,,42,0.076,2.1466,7094.4996,"ruang acuan UTS; {'threshold': 1.7037536116525662, 'branching_factor': 100, 'n_clusters': 3}"
+M6 konfirmasi uji,GMM tuned,,42,0.1873,1.9274,23206.0348,"ruang acuan UTS; {'n_components': 2, 'covariance_type': 'full', 'reg_covar': 0.08781643618768444, 'n_init': 3, 'init_params': 'kmeans'}"

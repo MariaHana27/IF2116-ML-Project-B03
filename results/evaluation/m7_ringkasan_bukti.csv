@@ -1,0 +1,13 @@
+butir,nilai
+Model final,"K-Means {'n_clusters': 2, 'init': 'k-means++', 'n_init': 1, 'tol': 0.01}"
+Fitur terpilih,20 dari 22 kolom
+Silhouette uji (ruang acuan),0.1933
+eta2 uji,0.4802
+Titik tidak sesuai (uji),2.22
+"Titik tidak sesuai K-Means UTS (uji, ruang acuan)",2.92
+Segmen terburuk,"['time_period', 'Malam']"
+Jam dengan titik tidak sesuai tertinggi,22
+Fitur paling penting (permutasi),hour_siklik
+ARI pada noise sigma 0.5,0.755
+ARI minimum bootstrap/seed,0.926
+Label identik pada run ulang,True

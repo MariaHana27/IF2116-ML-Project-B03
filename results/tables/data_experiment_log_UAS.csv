@@ -1,0 +1,51 @@
+eksperimen,algoritma,parameter,seed,silhouette,davies_bouldin,calinski_harabasz,catatan
+M2 Baseline,B0 Label acak (K=3),seed=42,42,-0.0011,295.1667,2.0433,metrik = data uji; batas bawah
+M2 Baseline,B1 Aturan periode waktu,5 kelompok,42,0.0826,2.7791,9769.1247,metrik = data uji; 
+M2 Baseline,B2 Aturan kelas jalan,5 kelompok,42,0.0827,2.9935,5515.2487,metrik = data uji; 
+M2 Baseline,B3 Aturan jam sepi x motorway/trunk,4 kelompok,42,0.146,2.1137,8615.6341,metrik = data uji; dirancang dari EDA
+M2 Kandidat UTS,K-Means (K=3),n_init=10,42,0.2055,1.6502,19741.2683,metrik = data uji; 
+M2 Kandidat UTS,K-Means (K=4),n_init=10,42,0.1714,1.8428,17708.2918,metrik = data uji; 
+M2 Kandidat UTS,Gaussian Mixture (K=3),"diag, n_init=3",42,0.0838,2.6924,11328.6006,metrik = data uji; 
+M2 Kandidat UTS,Agglomerative Ward (K=3),8000 baris; centroid terdekat,42,0.204,1.6592,19501.3068,metrik = data uji; 
+M2 tuning BIRCH,BIRCH,"threshold=0.7, n_clusters=3, bf=50",42,0.1624,1.7386,15170.3754,sub-cluster=4743; silh latih=0.1700
+M2 tuning BIRCH,BIRCH,"threshold=0.7, n_clusters=4, bf=50",42,0.1285,1.7607,12981.5958,sub-cluster=4743; silh latih=0.1305
+M2 tuning BIRCH,BIRCH,"threshold=0.85, n_clusters=3, bf=50",42,0.1158,2.0364,12280.5797,sub-cluster=2938; silh latih=0.1266
+M2 tuning BIRCH,BIRCH,"threshold=0.85, n_clusters=4, bf=50",42,0.0968,2.0241,12170.4601,sub-cluster=2938; silh latih=0.1005
+M2 tuning BIRCH,BIRCH,"threshold=1.0, n_clusters=3, bf=50",42,0.1233,1.9771,12871.2394,sub-cluster=1482; silh latih=0.1345
+M2 tuning BIRCH,BIRCH,"threshold=1.0, n_clusters=4, bf=50",42,0.1231,1.5923,8749.5009,sub-cluster=1482; silh latih=0.1343
+M2 tuning BIRCH,BIRCH,"threshold=1.5, n_clusters=3, bf=50",42,0.4084,0.7296,2694.3439,sub-cluster=299; silh latih=0.4074
+M2 tuning BIRCH,BIRCH,"threshold=1.5, n_clusters=4, bf=50",42,0.3246,1.1119,5508.046,sub-cluster=299; silh latih=0.3203
+M2 tuning BIRCH,BIRCH,"threshold=2.0, n_clusters=3, bf=50",42,0.3498,1.1208,4957.5006,sub-cluster=64; silh latih=0.3380
+M2 tuning BIRCH,BIRCH,"threshold=2.0, n_clusters=4, bf=50",42,0.3444,1.0367,5216.5605,sub-cluster=64; silh latih=0.3368
+M2 tuning BIRCH,BIRCH,"threshold=2.5, n_clusters=3, bf=50",42,0.3159,0.9774,3339.574,sub-cluster=16; silh latih=0.3193
+M2 tuning BIRCH,BIRCH,"threshold=2.5, n_clusters=4, bf=50",42,0.3159,0.9961,2238.2609,sub-cluster=16; silh latih=0.3193
+M2 Kandidat M2,"BIRCH (thr=0.7, K=3)","bf=50, global=Ward",42,0.1624,1.7386,15170.3754,metrik = data uji; konfigurasi terpilih dari data latih
+M2 kestabilan,BIRCH,"thr=0.7, K=3",42,,,,"ARI rata2=0.302, min=0.167; K-Means rata2=0.892; ARI BIRCH vs KMeans=0.484"
+M3 fitur,K-Means (K=3),konfigurasi=A; kolom=26,42,0.0699,5.1644,7045.0544,silh_acuan; eta2 uji=0.3403; ARI stabil=0.971
+M3 fitur,K-Means (K=3),konfigurasi=B; kolom=22,42,0.1288,2.3323,17131.7116,silh_acuan; eta2 uji=0.5385; ARI stabil=0.976
+M3 fitur,K-Means (K=3),konfigurasi=C; kolom=21,42,0.0702,5.113,7063.1119,silh_acuan; eta2 uji=0.3416; ARI stabil=0.954
+M3 fitur,K-Means (K=3),konfigurasi=D; kolom=20,42,0.1284,2.335,17122.3792,silh_acuan; eta2 uji=0.5384; ARI stabil=0.974
+M3 fitur,BIRCH (K=3),konfigurasi=A; kolom=26,42,0.0306,13.2206,5175.8921,silh_acuan; eta2 uji=0.0080; ARI stabil=0.997
+M3 fitur,BIRCH (K=3),konfigurasi=B; kolom=22,42,0.0621,1.8457,4297.2416,silh_acuan; eta2 uji=0.2297; ARI stabil=0.338
+M3 fitur,BIRCH (K=3),konfigurasi=C; kolom=21,42,-0.0234,34.4176,25.9103,silh_acuan; eta2 uji=0.0002; ARI stabil=0.734
+M3 fitur,BIRCH (K=3),konfigurasi=D; kolom=20,42,0.1476,1.9317,15043.4722,silh_acuan; eta2 uji=0.4056; ARI stabil=0.247
+M4 kurva harian,K-Means sensor-hari,B1 bentuk 24 jam; K=2; n_init=10,42,0.2916,1.2729,16995.032,"metrik = ruang sensor-hari, data uji"
+M4 kurva harian,K-Means sensor-hari,B2 bentuk+level+hari libur; K=2; n_init=10,42,0.2901,1.3121,16371.309,"metrik = ruang sensor-hari, data uji"
+M4 perbandingan,"A: model terbaik M2-M3 (K-Means (K=3), fitur D)",K=3,42,0.1265,2.3368,16992.4064,eta2 uji=0.5447
+M4 perbandingan,B: B1 bentuk 24 jam (K-Means sensor-hari),K=2,42,0.0191,7.9437,1404.2321,eta2 uji=0.0010
+M4 perbandingan,B: B2 bentuk+level+hari libur (K-Means sensor-hari),K=2,42,0.0208,7.4249,1595.4377,eta2 uji=0.0003
+M4 perbandingan,C: hibrida Set A UTS + cluster kurva harian (B2 bentuk+level+hari libur),K=3,42,0.1962,1.8858,18594.7797,eta2 uji=0.4306
+M5 sensitivitas K,K-Means (K=3),subjek=A; K=2,42,0.1631,2.1281,19731.1004,"ruang fitur model, data uji"
+M5 sensitivitas K,K-Means (K=3),subjek=A; K=3,42,0.1034,2.5751,14034.5581,"ruang fitur model, data uji"
+M5 sensitivitas K,K-Means (K=3),subjek=A; K=4,42,0.1069,2.3908,11969.7704,"ruang fitur model, data uji"
+M5 sensitivitas K,K-Means (K=3),subjek=A; K=5,42,0.1129,2.1536,11294.2894,"ruang fitur model, data uji"
+M5 sensitivitas K,K-Means (K=3),subjek=A; K=6,42,0.1141,2.0284,10616.7859,"ruang fitur model, data uji"
+M5 sensitivitas K,K-Means (K=3),subjek=A; K=7,42,0.1149,1.9472,9936.6767,"ruang fitur model, data uji"
+M5 sensitivitas K,K-Means (K=3),subjek=A; K=8,42,0.1025,1.9954,9269.6804,"ruang fitur model, data uji"
+M5 sensitivitas K,K-Means (K=3),subjek=C; K=2,42,0.1853,1.93,23018.9199,"ruang fitur model, data uji"
+M5 sensitivitas K,K-Means (K=3),subjek=C; K=3,42,0.184,1.9538,17281.5229,"ruang fitur model, data uji"
+M5 sensitivitas K,K-Means (K=3),subjek=C; K=4,42,0.159,1.9278,16236.4089,"ruang fitur model, data uji"
+M5 sensitivitas K,K-Means (K=3),subjek=C; K=5,42,0.1609,1.7805,15026.1333,"ruang fitur model, data uji"
+M5 sensitivitas K,K-Means (K=3),subjek=C; K=6,42,0.1567,1.7078,14040.259,"ruang fitur model, data uji"
+M5 sensitivitas K,K-Means (K=3),subjek=C; K=7,42,0.1657,1.6347,13131.1772,"ruang fitur model, data uji"
+M5 sensitivitas K,K-Means (K=3),subjek=C; K=8,42,0.1414,1.7728,12382.8012,"ruang fitur model, data uji"

@@ -1,0 +1,4 @@
+Model,Metode tuning,Hyperparameter yang diuji,Jumlah trial,Trial valid,Trial degeneratif/gagal,Waktu tuning (dtk)
+K-Means,Grid Search,"n_clusters, init, n_init, tol",48,48,0,325.5
+BIRCH,Random Search (ParameterSampler),"threshold, branching_factor, n_clusters",24,2,22,327.8
+GMM,Optuna (TPE),"n_components, covariance_type, reg_covar, n_init, init_params",30,27,3,715.8

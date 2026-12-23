@@ -1,0 +1,25 @@
+area,subjek,bukti,nilai,satuan/keterangan
+1 Error distribution,A,"porsi titik tidak sesuai (Silhouette<0), uji",8.01,persen
+1 Error distribution,A,cluster dengan porsi tidak sesuai tertinggi: 1,17.26,persen
+1 Error distribution,A,jam dengan porsi tidak sesuai tertinggi: 23,15.58,persen
+2 Segmen,A,segmen terburuk: periode_waktu=Pagi,0.0663,Silhouette uji
+2 Segmen,A,segmen terbaik: periode_waktu=Dini hari,0.1414,Silhouette uji
+2 Segmen,A,segmen dengan pergeseran uji-latih terbesar: jenis_jalan=motorway_trunk,-0.0121,selisih Silhouette
+3 Sensitivitas K,A,K dengan Silhouette uji tertinggi: 2,0.1631,K model utama=3: 0.1034
+3 Sensitivitas K,A,ARI minimum terhadap model utama di seluruh K yang diuji (2-8),0.228,ARI
+5 Ukuran sampel,A,jurang Silhouette latih-uji pada n terbesar,0.0039,selisih
+5 Ukuran sampel,A,"n terkecil dengan ARI rata-rata >= 0,9",25000,baris
+6 Robustness,A,"ARI rata-rata pada noise sigma=0,5",0.664,ARI
+6 Robustness,A,ARI minimum pada skenario bootstrap/seed/urutan,0.949,ARI
+1 Error distribution,C,"porsi titik tidak sesuai (Silhouette<0), uji",5.6,persen
+1 Error distribution,C,cluster dengan porsi tidak sesuai tertinggi: 0,55.73,persen
+1 Error distribution,C,jam dengan porsi tidak sesuai tertinggi: 8,10.11,persen
+2 Segmen,C,segmen terburuk: jenis_jalan=motorway_trunk,0.0773,Silhouette uji
+2 Segmen,C,segmen terbaik: periode_waktu=Dini hari,0.2544,Silhouette uji
+2 Segmen,C,segmen dengan pergeseran uji-latih terbesar: jenis_jalan=secondary,-0.019,selisih Silhouette
+3 Sensitivitas K,C,K dengan Silhouette uji tertinggi: 2,0.1853,K model utama=3: 0.1840
+3 Sensitivitas K,C,ARI minimum terhadap model utama di seluruh K yang diuji (2-8),0.304,ARI
+5 Ukuran sampel,C,jurang Silhouette latih-uji pada n terbesar,0.0117,selisih
+5 Ukuran sampel,C,"n terkecil dengan ARI rata-rata >= 0,9",tidak ada,baris
+6 Robustness,C,"ARI rata-rata pada noise sigma=0,5",0.714,ARI
+6 Robustness,C,ARI minimum pada skenario bootstrap/seed/urutan,0.845,ARI

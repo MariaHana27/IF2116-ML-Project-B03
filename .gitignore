@@ -1,0 +1,17 @@
+# data mentah (829 MB) tidak di-commit
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/external/*
+!data/external/.gitkeep
+# scratch keluaran notebook
+notebooks/out_uas/
+notebooks/figs_uas/
+*.executed.ipynb
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+**/_rerun/

@@ -1,0 +1,7 @@
+Pemeriksaan,Status,Bukti
+Cross-Validation digunakan dengan benar,Ya,Validasi temporal expanding-window 3 fold; blok latih selalu lebih awal daripada blok validasi (diverifikasi dengan assert tanggal)
+Preprocessing di dalam Pipeline,Ya,"Statistik rel_intensity dan rel_hour, imputer, scaler, one-hot, dan seleksi fitur di-fit hanya pada bagian latih tiap fold; model akhir berupa sklearn Pipeline"
+Feature selection tanpa informasi fold validasi,Ya,unsup_select dijalankan pada sampel latih tiap fold; kolom terpilih berbeda antar-fold dicatat di m6_fold_validasi.csv
+SMOTE hanya pada training fold,Tidak berlaku,Proyek unsupervised tanpa penanganan ketidakseimbangan kelas
+Test set tidak dipakai memilih hyperparameter,Ya,Seluruh pemilihan memakai skor CV; data uji hanya dipakai pada sel 6.11 setelah model final ditetapkan
+Random state dan konfigurasi dicatat,Ya,"SEED 42; ParameterSampler dan Optuna TPESampler memakai seed yang sama; ruang pencarian, jumlah trial, dan waktu tuning dicatat"

@@ -1,0 +1,4 @@
+Model,Best Parameters,Best CV Score (Silhouette),STD,eta2 CV,Davies-Bouldin CV
+K-Means,"{'n_clusters': 2, 'init': 'k-means++', 'n_init': 1, 'tol': 0.01}",0.1788700219495901,0.006987882803397981,0.4940357988417213,2.0088245649080787
+BIRCH,"{'threshold': 1.7037536116525662, 'branching_factor': 100, 'n_clusters': 3}",0.13174392733247184,0.009471519665249896,0.3711970129072373,2.1725477370485056
+GMM,"{'n_components': 2, 'covariance_type': 'full', 'reg_covar': 0.08781643618768444, 'n_init': 3, 'init_params': 'kmeans'}",0.1912449122555153,0.030859197438176618,0.1678745209745767,2.5536591507298216

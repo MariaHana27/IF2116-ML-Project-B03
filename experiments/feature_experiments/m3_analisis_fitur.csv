@@ -1,0 +1,14 @@
+fitur,tipe,n_unik,missing,skewness,varians_minmax,min,maks
+longitude,numerik,300,0,0.12,0.0222,-3.83291988382095,-3.58446156523939
+latitude,numerik,300,0,-0.0,0.0486,40.35016348743658,40.50584385551214
+traffic_intensity,numerik,18623,0,1.59,0.0005,0.0,25734.0
+wind,numerik,27,0,-0.07,0.0478,0.0,2.48
+temperature,numerik,27,0,0.24,0.0624,0.0,9.5
+precipitation,numerik,3,0,3.77,0.0439,0.0,5.5
+lanes,numerik,6,0,0.69,0.0499,1.0,6.0
+maxspeed,numerik,8,0,1.46,0.0119,20.0,100.0
+length,numerik,292,0,3.21,0.0168,6.157,1561.7570000000003
+hour,numerik,24,0,-0.0,0.0905,0.0,23.0
+oneway,kategorikal/biner,2,0,,,True,dominan 74.7%
+highway,kategorikal/biner,11,0,,,primary,dominan 40.1%
+day_type,kategorikal/biner,4,0,,,Working day,dominan 81.7%
